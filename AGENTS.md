@@ -1,6 +1,6 @@
 # Agent guide — gizelo.dev
 
-Robert Gizelo's personal website: a full-stack developer who builds products end to end and shows the products he has built. It speaks in one voice to three audiences: recruiters and engineering leads (linked from the CV and LinkedIn), founders and startups, and small businesses (linked from cold emails). It is open to new roles, projects and collaborations, and it is not a sales page.
+Robert Gizelo's personal website: a full-stack AI engineer who builds products end to end and shows the products he has built. It speaks in one voice to three audiences: recruiters and engineering leads (linked from the CV and LinkedIn), founders and startups, and small businesses (linked from cold emails). It is open to new roles, projects and collaborations, and it is not a sales page.
 
 ## Stack
 

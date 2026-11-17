@@ -195,7 +195,7 @@ await render(
       h(
         "div",
         { style: { fontSize: 20, color: electric, letterSpacing: 3, marginBottom: 28 } },
-        "ROBERT GIZELO — FULL-STACK DEVELOPER",
+        "ROBERT GIZELO — FULL-STACK AI ENGINEER",
       ),
       h(
         "div",

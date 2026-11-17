@@ -103,7 +103,7 @@ export const products: Product[] = [
     platforms: "Desktop · Web",
     client: "for Gimecs GmbH",
     summary:
-      "A desktop app and a web app for industrial teams, with real-time machine data, user roles and AI that turns PDF specs into filled forms. In use at Gimecs customers.",
+      "A desktop app and a web app for industrial teams, with real-time machine data, user roles and AI that turns PDF datasheets into filled forms. In use at Gimecs customers.",
     detail: "Made for welding: runs welding programs and reads live machine data over OPC UA.",
     role: "solo",
     myPart:
@@ -219,7 +219,7 @@ export const caseStudies: CaseStudy[] = [
     name: "Girex",
     kind: "Stablecoin cards and payments · Web and iOS",
     role: "lead",
-    roleTitle: "Lead Full-Stack & Mobile Developer (Freelance)",
+    roleTitle: "Full-Stack & Mobile Engineer (Contract)",
     timeline: "Jun 2025–present",
     stack: "React, React Native (Expo), NestJS, PostgreSQL, Redis",
     status: "Web beta live · iOS in TestFlight",
@@ -263,12 +263,12 @@ export const caseStudies: CaseStudy[] = [
     kind: "Desktop and web app",
     client: "Gimecs GmbH",
     role: "solo",
-    roleTitle: "Full-Stack Developer (Freelance)",
+    roleTitle: "Full-Stack Engineer (Contract)",
     timeline: "Apr 2025–Jan 2026",
-    stack: "Electron, React, TypeScript, MUI, Node.js, Express, MongoDB, node-opcua, Anthropic API",
+    stack: "Electron, React, TypeScript, MUI, Node.js, Express, MongoDB, node-opcua, OpenAI API",
     status: "In use at Gimecs customers",
     summary:
-      "A desktop app and a web app I built alone, from scratch, for Gimecs GmbH. Both work with live machine data and user roles, and AI turns PDF specs into filled forms.",
+      "A desktop app and a web app I built alone, from scratch, for Gimecs GmbH. Both work with live machine data and user roles, and AI turns PDF datasheets into filled forms.",
     detail:
       "Made for industrial welding: the desktop app works offline on shop-floor PCs and reads live machine data over OPC UA.",
     problem:
@@ -305,7 +305,7 @@ export const caseStudies: CaseStudy[] = [
       "Welding procedure specifications created and edited through forms or a visual editor.",
       "A four-stage converter that moves legacy welding programs into JSON schemas.",
       "Feature access by user role and by operating mode, General or Embedded.",
-      "A web app for specifications with live monitoring over WebSockets, and AI autofill that reads PDF specs through the Anthropic API.",
+      "A web app for specifications with live monitoring over WebSockets, and AI autofill that reads PDF datasheets through the OpenAI API.",
     ],
     scale: [
       { value: "120+", label: "React components" },
@@ -319,7 +319,7 @@ export const caseStudies: CaseStudy[] = [
     name: "House of Smile",
     kind: "Dental clinic website",
     role: "solo",
-    roleTitle: "Full-Stack Developer (own initiative)",
+    roleTitle: "Full-Stack Engineer (own initiative)",
     timeline: "Built in one month · live since Jul 2026",
     stack: "Next.js, TypeScript, static hosting",
     status: "Live",
@@ -360,7 +360,7 @@ export const caseStudies: CaseStudy[] = [
     name: "Chocolatin Labs",
     kind: "Breeder website with CMS",
     role: "solo",
-    roleTitle: "Full-Stack Developer, with a designer",
+    roleTitle: "Full-Stack Engineer, with a designer",
     timeline: "Apr–May 2025",
     stack: "Next.js, Payload CMS, MongoDB",
     status: "Live",

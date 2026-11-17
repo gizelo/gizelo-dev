@@ -1,6 +1,6 @@
 # gizelo.dev
 
-Robert Gizelo's personal website: a full-stack developer showing the products he has built, for
+Robert Gizelo's personal website: a full-stack AI engineer showing the products he has built, for
 recruiters, founders and small businesses. Agent and contributor guide: [AGENTS.md](./AGENTS.md).
 
 ## Stack
