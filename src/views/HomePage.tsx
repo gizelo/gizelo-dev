@@ -21,7 +21,7 @@ const HomePage = () => {
       <main id="main-content">
         <section className="site-container grid items-center gap-12 pb-12 pt-12 sm:gap-16 lg:grid-cols-[1.1fr_0.9fr] lg:gap-12 lg:pb-16 lg:pt-16">
           <div className="relative z-10">
-            <p className="eyebrow">Robert Gizelo — Full-Stack AI Engineer</p>
+            <p className="eyebrow">Robert Gizelo — Full-Stack Engineer</p>
             <h1 className="mt-6 text-[clamp(2.75rem,8vw,6.5rem)] font-bold leading-[0.95] tracking-[-0.06em] text-ink">
               I build apps
               <br />

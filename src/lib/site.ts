@@ -1,8 +1,8 @@
 export const site = {
   url: "https://www.gizelo.dev",
   name: "Robert Gizelo",
-  jobTitle: "Full-Stack AI Engineer",
-  title: "Robert Gizelo — Full-Stack AI Engineer",
+  jobTitle: "Full-Stack Engineer",
+  title: "Robert Gizelo — Full-Stack Engineer",
   description:
     "I build web, mobile and desktop apps end to end with React, Next.js, TypeScript and Node.js. See the products I’ve built, solo, as lead developer and in teams.",
   ogImage: "/og-image.png",
