@@ -53,7 +53,7 @@ const ContactForm = () => {
             aria-hidden="true"
           />
           <h2 className="mt-5 max-w-lg text-4xl font-bold leading-tight tracking-[-0.04em] text-white sm:text-5xl">
-            Share what you’ve got. Let’s make it work.
+            Share what you&apos;ve got. Let&apos;s make it work.
           </h2>
           <div className="mt-8 flex flex-wrap gap-3">
             <a

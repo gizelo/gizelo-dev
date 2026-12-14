@@ -37,7 +37,14 @@ const girexPhones = [
   { src: girexNativeSwapQuote, alt: "Girex iOS swap with rate and fee" },
 ];
 
-export const skills = ["React", "Next.js", "TypeScript", "Node.js", "React Native"];
+export const skills = [
+  "React",
+  "Next.js",
+  "TypeScript",
+  "Node.js/NestJS",
+  "React Native",
+  "AI/LLM integrations",
+];
 
 export const whatIDo = [
   {
@@ -53,7 +60,7 @@ export const whatIDo = [
   {
     icon: ScanText,
     title: "AI integrations",
-    body: "I use an LLM to read PDFs and CVs and fill in the form, so people only check and save.",
+    body: "LLM features in real products: PDFs and CVs turned into structured data, support bots that hand off to a human.",
   },
   {
     icon: Wrench,
@@ -65,7 +72,7 @@ export const whatIDo = [
 export const howIWork = [
   {
     title: "Understand the problem",
-    body: "Whether it’s a ticket or an idea, I start by asking who it’s for and what has to work.",
+    body: "Whether it's a ticket or an idea, I start by asking who it's for and what has to work.",
   },
   {
     title: "Agree on a plan",
@@ -91,23 +98,22 @@ export const products: Product[] = [
       "An everyday app for holding and spending stablecoins: cards, Apple Pay, swaps and transfers to contacts.",
     role: "lead",
     myPart:
-      "Put together a team of up to five, planned the releases with the founder and was the main developer on the web app, backend and iOS app.",
+      "Turned the founder's idea into a release plan, chose the architecture and was the main developer on the web app, the NestJS backend and the iOS app.",
     phones: girexPhones,
     caseSlug: "girex",
     website: "https://girex.io/",
   },
   {
     id: "gimecs",
-    name: "Welding Program Designer & WPS",
-    kind: "Software for industrial teams",
-    platforms: "Desktop · Web",
+    name: "Welding Program Designer",
+    kind: "Offline desktop app for welding machines",
+    platforms: "Desktop",
     client: "for Gimecs GmbH",
     summary:
-      "A desktop app and a web app for industrial teams, with real-time machine data, user roles and AI that turns PDF datasheets into filled forms. In use at Gimecs customers.",
-    detail: "Made for welding: runs welding programs and reads live machine data over OPC UA.",
+      "An offline desktop app for welding machines: runs welding programs, reads live machine data over OPC UA and uses AI to turn PDF datasheets into filled forms. Sold and running at Gimecs customers.",
     role: "solo",
     myPart:
-      "Built both alone, from scratch: from learning the domain to a working app and client demos.",
+      "Built it alone, from scratch: from learning the welding domain to a working app and client demos.",
     image: {
       src: gimecsProgramExecute,
       alt: "Welding Program Designer running a program with live machine gauges and a task list",
@@ -154,7 +160,7 @@ export const products: Product[] = [
     summary:
       "A multilingual catalogue of dogs and litters, run by the breeder without a developer.",
     role: "solo",
-    myPart: "Built the site, the CMS and the enquiry forms, working from a designer’s layouts.",
+    myPart: "Built the site, the CMS and the enquiry forms, working from a designer's layouts.",
     image: {
       src: chocolatinLabsHome,
       alt: "Chocolatin Labs homepage with the breeder and a Labrador puppy",
@@ -220,7 +226,7 @@ export const caseStudies: CaseStudy[] = [
     kind: "Stablecoin cards and payments · Web and iOS",
     role: "lead",
     roleTitle: "Full-Stack & Mobile Engineer (Contract)",
-    timeline: "Jun 2025–present",
+    timeline: "Jun 2025 to present",
     stack: "React, React Native (Expo), NestJS, PostgreSQL, Redis",
     status: "Web beta live · iOS in TestFlight",
     website: "https://girex.io/",
@@ -228,7 +234,7 @@ export const caseStudies: CaseStudy[] = [
     problem:
       "The founder wanted an app that lets ordinary people keep stablecoins and spend them like money. The business idea was there; it needed a product plan, a team and a first release.",
     myPart:
-      "I estimated scope and timeline, found the developers and the designer and split the work into stages. I was the main developer on the web app, backend and iOS app, and reviewed the front-end developer’s code.",
+      "I turned the business idea into a release plan, chose the stack and architecture and was the main developer on the web app, backend and iOS app, reviewing the front-end developer's code.",
     outcome:
       "The web beta is in production: early users create accounts and cards and pay with them. The iOS app is in TestFlight.",
     phones: girexPhones,
@@ -255,24 +261,25 @@ export const caseStudies: CaseStudy[] = [
       "P2P trading with escrow, appeals and a live chat between both sides of a deal.",
       "The iOS app in React Native and Expo on the existing API, in TestFlight about two months after the start.",
       "An admin panel with a log of critical actions, CI deploys with migrations and error tracking.",
+      "A support bot on the Claude API that answers real users and hands complex cases to a human operator, checked by evals in CI.",
     ],
   },
   {
     slug: "gimecs",
-    name: "Welding Program Designer & WPS",
-    kind: "Desktop and web app",
+    name: "Welding Program Designer",
+    kind: "Offline desktop app, with a web app for specifications",
     client: "Gimecs GmbH",
     role: "solo",
     roleTitle: "Full-Stack Engineer (Contract)",
-    timeline: "Apr 2025–Jan 2026",
+    timeline: "Apr 2025 to Jan 2026",
     stack: "Electron, React, TypeScript, MUI, Node.js, Express, MongoDB, node-opcua, OpenAI API",
     status: "In use at Gimecs customers",
     summary:
-      "A desktop app and a web app I built alone, from scratch, for Gimecs GmbH. Both work with live machine data and user roles, and AI turns PDF datasheets into filled forms.",
+      "An offline desktop app for welding machines that I built alone, from scratch, for Gimecs GmbH: live machine data over OPC UA, user roles, and AI that turns PDF datasheets into filled forms.",
     detail:
       "Made for industrial welding: the desktop app works offline on shop-floor PCs and reads live machine data over OPC UA.",
     problem:
-      "Gimecs makes industrial automation software. Its customers’ operators needed to prepare welding procedure specifications (WPS), run welding programs and watch the machines live, offline on shop-floor PCs.",
+      "Gimecs makes industrial automation software. Its customers' operators needed to prepare welding procedure specifications (WPS), run welding programs and watch the machines live, offline on shop-floor PCs.",
     myPart:
       "As the only developer, I went from learning the welding domain and what the client needed to a working app and demos: the desktop app, the web app and the machine integration.",
     outcome:
@@ -326,11 +333,11 @@ export const caseStudies: CaseStudy[] = [
     website: "https://www.houseofsmile.de/",
     summary: "A new website in three languages for a dental clinic, with clear booking paths.",
     problem:
-      "The clinic’s old website was out of date and made it hard for patients to understand the practice or book an appointment.",
+      "The clinic's old website was out of date and made it hard for patients to understand the practice or book an appointment.",
     myPart:
       "I noticed it, proposed a redesign with a quick demo and, once the clinic agreed, did all of it: structure, copy in three languages, design, code, legal pages and launch.",
     outcome:
-      "Live on the clinic’s own domain since July 2026, with Doctolib booking visible across the site.",
+      "Live on the clinic's own domain since July 2026, with Doctolib booking visible across the site.",
     cover: {
       src: houseOfSmileHome,
       alt: "House of Smile dental clinic homepage with team portrait and booking button",
@@ -352,7 +359,7 @@ export const caseStudies: CaseStudy[] = [
       "Doctolib booking paths and contact details on every key page.",
       "Service, team, gallery, FAQ and legal pages.",
       "GDPR-aware maps and consent management.",
-      "Static deployment on the clinic’s existing hosting, with redirects and security headers.",
+      "Static deployment on the clinic's existing hosting, with redirects and security headers.",
     ],
   },
   {
@@ -361,7 +368,7 @@ export const caseStudies: CaseStudy[] = [
     kind: "Breeder website with CMS",
     role: "solo",
     roleTitle: "Full-Stack Engineer, with a designer",
-    timeline: "Apr–May 2025",
+    timeline: "Apr to May 2025",
     stack: "Next.js, Payload CMS, MongoDB",
     status: "Live",
     website: "https://www.chocolatinlabs.com/",

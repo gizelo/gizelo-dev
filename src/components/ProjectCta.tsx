@@ -19,7 +19,7 @@ const ProjectCta = ({ next }: ProjectCtaProps) => (
     />
     <div className="site-container relative flex flex-col gap-8 lg:flex-row lg:items-end lg:justify-between">
       <h2 className="max-w-[16ch] pr-16 text-4xl font-bold leading-none tracking-[-0.045em] sm:text-5xl lg:pr-0 lg:text-6xl">
-        Got a project in mind? Let’s make it real.
+        Got a project in mind? Let&apos;s make it real.
       </h2>
       <div className="flex flex-col gap-3 sm:flex-row">
         <SectionLink

@@ -1,6 +1,6 @@
 # Agent guide — gizelo.dev
 
-Robert Gizelo's personal website: a full-stack engineer who builds products end to end and shows the products he has built. It speaks in one voice to three audiences: recruiters and engineering leads (linked from the CV and LinkedIn), founders and startups, and small businesses (linked from cold emails). It is open to new roles, projects and collaborations, and it is not a sales page.
+Robert Gizelo's personal website: a full-stack engineer who builds products end to end and shows the products he has built. It speaks in one voice to three audiences: recruiters and engineering leads (linked from the CV and LinkedIn), founders and startups, and small businesses. It is open to full-time roles, contracts and projects, and it is not a sales page.
 
 ## Stack
 
@@ -53,7 +53,7 @@ Import alias `@/*` → `./src/*`. Most copy lives in `src/constants.ts`; change 
 - Personal, confident first-person voice ("I"), not an agency "we". No sales promises.
 - Cards are named by product, not by company; the client company goes in the small line.
 - State Robert's role honestly on every product: what he did alone, as lead, or as part of a team.
-- No invented metrics, clients, launches or results. Facts come from `~/Documents/Career/profile.md`. Credit collaborators (e.g. the Chocolatin Labs designer).
+- No invented metrics, clients, launches or results. Facts come from Robert's fact sheet. Credit collaborators (e.g. the Chocolatin Labs designer).
 - No location or geography on the site.
 
 ## Behaviour that must not regress

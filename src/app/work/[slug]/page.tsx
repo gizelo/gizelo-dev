@@ -25,7 +25,7 @@ export async function generateMetadata({ params }: PageProps): Promise<Metadata>
   }
 
   const url = caseStudyPath(project.slug);
-  const title = `${project.name} — ${site.name}`;
+  const title = `${project.name} | ${site.name}`;
   const image = {
     url: caseStudyOgImage(project.slug),
     alt: `${project.name} case study by ${site.name}`,
