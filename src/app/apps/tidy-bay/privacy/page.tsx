@@ -18,8 +18,8 @@ export default function Page() {
     >
       <p>
         This policy explains what personal data is processed when you play Tidy Bay (the “App”),
-        why, and what rights you have. We keep it short and plain. We do not ask you to create an
-        account, and we do not sell your personal data for money.
+        why, and what rights you have. I keep it short and plain. I do not ask you to create an
+        account, and I do not sell your personal data for money.
       </p>
 
       <h2 id="controller">1. Who is responsible</h2>
@@ -38,7 +38,7 @@ export default function Page() {
           Email: <a href="mailto:robertgizelo25@gmail.com">robertgizelo25@gmail.com</a>
         </address>
       </div>
-      <p>We have not appointed a data protection officer because we are not legally required to.</p>
+      <p>I have not appointed a data protection officer because I am not legally required to.</p>
 
       <h2 id="summary">2. Summary</h2>
       <div className="legal-table">
@@ -59,7 +59,7 @@ export default function Page() {
             </tr>
             <tr>
               <td>Gameplay and progression events, device information, a random analytics ID</td>
-              <td>GameAnalytics (our processor)</td>
+              <td>GameAnalytics (my processor)</td>
               <td>To understand how the game is played and improve it</td>
             </tr>
             <tr>
@@ -71,8 +71,8 @@ export default function Page() {
               <td>To show ads that keep the game free, measure them and prevent fraud</td>
             </tr>
             <tr>
-              <td>Your email and its content, if you contact us</td>
-              <td>Us</td>
+              <td>Your email and its content, if you contact me</td>
+              <td>Me</td>
               <td>To answer your request</td>
             </tr>
           </tbody>
@@ -81,8 +81,8 @@ export default function Page() {
 
       <h2 id="local">3. Data stored on your device</h2>
       <p>
-        Your game progress, settings and consent choices are saved locally on your device. We do not
-        receive them. They are deleted when you delete the App. Because there are no accounts, we
+        Your game progress, settings and consent choices are saved locally on your device. I do not
+        receive them. They are deleted when you delete the App. Because there are no accounts, I
         cannot restore progress after the App has been deleted.
       </p>
 
@@ -105,15 +105,15 @@ export default function Page() {
         </li>
       </ul>
       <p>
-        GameAnalytics ApS (Copenhagen, Denmark) processes this data on our behalf under a data
+        GameAnalytics ApS (Copenhagen, Denmark) processes this data on my behalf under a data
         processing agreement (Art. 28 GDPR) and may not use it for its own purposes. Privacy policy:{" "}
         <a href="https://gameanalytics.com/privacy/">gameanalytics.com/privacy</a>.
       </p>
       <p>
         <strong>Legal basis:</strong> where the law requires consent for accessing or storing
         information on your device (for example in the EU/EEA under Art. 6(1)(a) GDPR and § 25(1) of
-        the German TDDDG, and in the UK), we only use analytics after you have consented in the
-        consent dialog. Elsewhere, we rely on our legitimate interest in improving and operating the
+        the German TDDDG, and in the UK), I only use analytics after you have consented in the
+        consent dialog. Elsewhere, I rely on my legitimate interest in improving and operating the
         game (Art. 6(1)(f) GDPR). You can withdraw consent at any time in the App under{" "}
         <em>Settings → Privacy</em>.
       </p>
@@ -157,7 +157,7 @@ export default function Page() {
       </p>
       <p>
         <strong>Legal basis:</strong> consent (Art. 6(1)(a) GDPR, § 25(1) TDDDG) for personalised
-        ads and for accessing or storing information on your device where required; otherwise our
+        ads and for accessing or storing information on your device where required; otherwise my
         legitimate interest in financing the free game through ads and in preventing ad fraud (Art.
         6(1)(f) GDPR).
       </p>
@@ -174,14 +174,14 @@ export default function Page() {
       <p>
         The current version of the App has no purchases. If in-app purchases are offered in the
         future, payments are processed entirely by Apple (or by Google on Android) under their own
-        privacy policies. We receive no payment details, only confirmation that a purchase was made
-        so that we can deliver it.
+        privacy policies. I receive no payment details, only confirmation that a purchase was made
+        so that I can deliver it.
       </p>
 
-      <h2 id="contact-data">7. When you contact us</h2>
+      <h2 id="contact-data">7. When you contact me</h2>
       <p>
-        If you email us, we process your email address and the content of your message to answer you
-        (Art. 6(1)(b) or (f) GDPR). We delete this correspondence once your request is resolved,
+        If you email me, I process your email address and the content of your message to answer you
+        (Art. 6(1)(b) or (f) GDPR). I delete this correspondence once your request is resolved,
         unless statutory retention obligations apply.
       </p>
 
@@ -211,7 +211,7 @@ export default function Page() {
       <p>Under the GDPR you have the right to:</p>
       <ul>
         <li>
-          <strong>access</strong> the personal data we hold about you (Art. 15);
+          <strong>access</strong> the personal data I hold about you (Art. 15);
         </li>
         <li>
           have inaccurate data <strong>corrected</strong> (Art. 16);
@@ -236,15 +236,15 @@ export default function Page() {
         <li>
           <strong>lodge a complaint</strong> with a data protection supervisory authority (Art. 77),
           in particular in the EU member state of your habitual residence or place of work, or with
-          the data protection authority of the German federal state in which we are established.
+          the data protection authority of the German federal state in which I am established.
         </li>
       </ul>
       <h3 id="deletion">Requesting access or deletion of analytics data</h3>
       <p>
-        Because we do not know who you are, we need your App’s analytics ID to find your data. It is
+        Because I do not know who you are, I need your App’s analytics ID to find your data. It is
         shown in the App under <em>Settings</em>. Email it to{" "}
         <a href="mailto:robertgizelo25@gmail.com">robertgizelo25@gmail.com</a> with your request,
-        and we will handle it within one month. To stop future collection, withdraw consent under{" "}
+        and I will handle it within one month. To stop future collection, withdraw consent under{" "}
         <em>Settings → Privacy</em> or delete the App. For data Google holds as an independent
         controller, you can also contact Google directly.
       </p>
@@ -258,10 +258,10 @@ export default function Page() {
         purposes and recipients are described above.
       </p>
       <p>
-        We do not sell personal information for money. Allowing Google to use data for personalised
+        I do not sell personal information for money. Allowing Google to use data for personalised
         (cross-context behavioural) advertising may be considered “selling” or “sharing” under some
         U.S. state privacy laws. You can opt out at any time in the App under{" "}
-        <em>Settings → Privacy</em>. We do not use sensitive personal information and we do not
+        <em>Settings → Privacy</em>. I do not use sensitive personal information and I do not
         knowingly sell or share personal information of consumers under 16.
       </p>
       <p>
@@ -269,29 +269,29 @@ export default function Page() {
         personal information, to opt out of its sale or sharing and of targeted advertising, and not
         to be discriminated against for exercising these rights. To make a request, email{" "}
         <a href="mailto:robertgizelo25@gmail.com">robertgizelo25@gmail.com</a> as described in
-        section 10. You may use an authorised agent. If we deny your request, you may appeal by
-        replying to our answer.
+        section 10. You may use an authorised agent. If I deny your request, you may appeal by
+        replying to my answer.
       </p>
 
       <h2 id="children">12. Children</h2>
       <p>
-        Tidy Bay is a general-audience game and is not directed at children under 13. We do not
+        Tidy Bay is a general-audience game and is not directed at children under 13. I do not
         knowingly collect personal data from children under 13 (or under the age of digital consent
         in your country, such as 16 in Germany). If you believe a child has provided personal data
-        through the App, please contact us and we will delete it.
+        through the App, please contact me and I will delete it.
       </p>
 
       <h2 id="security">13. Security</h2>
       <p>
         Data sent by the App to GameAnalytics and Google is transmitted over encrypted connections
-        (HTTPS). We do not operate our own servers that store your data.
+        (HTTPS). I do not operate my own servers that store your data.
       </p>
 
       <h2 id="changes">14. Changes to this policy</h2>
       <p>
-        We may update this policy when the App or the law changes. The current version is always
+        I may update this policy when the App or the law changes. The current version is always
         available on this page, with its effective date at the top. If a change requires your
-        consent, we will ask for it in the App.
+        consent, I will ask for it in the App.
       </p>
 
       <h2 id="contact">15. Contact</h2>
