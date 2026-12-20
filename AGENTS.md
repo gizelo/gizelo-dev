@@ -24,7 +24,8 @@ There is no automated test suite. Before handing over a change run `format:check
 ## Structure
 
 ```
-src/app/                    routes: / , /work/[slug], robots.ts, sitemap.ts, not-found; icon.svg, apple-icon.png, favicon.ico
+src/app/                    routes: / , /work/[slug], /apps, /apps/[app], /apps/[app]/privacy, /impressum, /privacy,
+                            robots.ts, sitemap.ts, not-found; icon.svg, apple-icon.png, favicon.ico
 src/views/                  page-level views (HomePage, case study pages)
 src/components/             shared components (SiteHeader, SiteFooter, ProductCard, RoleLabel, ContactForm, JsonLd, …)
 src/constants.ts            site content: navigation, skills, services, process, products, case studies
@@ -54,7 +55,8 @@ Import alias `@/*` → `./src/*`. Most copy lives in `src/constants.ts`; change 
 - Cards are named by product, not by company; the client company goes in the small line.
 - State Robert's role honestly on every product: what he did alone, as lead, or as part of a team.
 - No invented metrics, clients, launches or results. Facts come from Robert's fact sheet. Credit collaborators (e.g. the Chocolatin Labs designer).
-- No location or geography on the site.
+- No location or geography on the site, except the postal address the law requires on `/impressum` and in the privacy pages (it lives in `src/lib/site.ts`).
+- Robert's own products (`ownApps` in `src/constants.ts`) live under `/apps`: each has a page with support and its own privacy policy, and the App Store listings link to these URLs, so they must not change. `public/app-ads.txt` is read by AdMob at the domain root.
 
 ## Behaviour that must not regress
 

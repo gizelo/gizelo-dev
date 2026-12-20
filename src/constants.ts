@@ -406,3 +406,16 @@ export const caseStudies: CaseStudy[] = [
 ];
 
 export const getCaseStudy = (slug: string) => caseStudies.find((project) => project.slug === slug);
+
+// Products I own and publish under my own name; each one has its own page and privacy policy.
+export const ownApps = [
+  {
+    slug: "tidy-bay",
+    name: "Tidy Bay",
+    kind: "Mobile game",
+    platform: "iOS",
+    status: "Coming soon to the App Store",
+    summary:
+      "Steer a hungry whirlpool around a snowy, storm-wrecked bay, swallow everything in sight and grow big enough to tidy it all up.",
+  },
+] as const;

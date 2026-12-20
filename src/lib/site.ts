@@ -13,6 +13,12 @@ export const site = {
     github: "https://github.com/gizelo",
     telegram: "https://t.me/gizelo",
   },
+  email: "robertgizelo25@gmail.com",
+  address: {
+    street: "Kolpingstraße 5",
+    city: "69493 Hirschberg an der Bergstraße",
+    country: "Germany",
+  },
 } as const;
 
 // Web3Forms access keys are public by design: they only allow sending to the verified inbox.
@@ -26,3 +32,7 @@ export const absoluteUrl = (path = "/") => new URL(path, site.url).toString();
 export const caseStudyPath = (slug: string) => `/work/${slug}`;
 
 export const caseStudyOgImage = (slug: string) => `${caseStudyPath(slug)}/og.png`;
+
+export const appsPath = "/apps";
+
+export const appPath = (slug: string) => `${appsPath}/${slug}`;

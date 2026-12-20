@@ -63,6 +63,64 @@
     @apply outline-none focus-visible:ring-2 focus-visible:ring-electric focus-visible:ring-offset-4 focus-visible:ring-offset-white;
   }
 
+  .legal-prose {
+    @apply text-base leading-relaxed text-ink/80;
+  }
+
+  .legal-prose h2 {
+    @apply mb-3 mt-12 text-2xl font-bold tracking-[-0.02em] text-ink;
+  }
+
+  .legal-prose h3 {
+    @apply mb-2 mt-8 text-lg font-bold text-ink;
+  }
+
+  .legal-prose p,
+  .legal-prose ul {
+    @apply mt-4;
+  }
+
+  .legal-prose ul {
+    @apply list-disc space-y-2 pl-5;
+  }
+
+  .legal-prose a {
+    @apply font-medium text-electric underline underline-offset-4 hover:text-electric-dark;
+  }
+
+  .legal-prose address {
+    @apply not-italic;
+  }
+
+  .legal-prose strong {
+    @apply text-ink;
+  }
+
+  .legal-card {
+    @apply mt-4 bg-ink/[0.04] p-5;
+  }
+
+  .legal-table {
+    @apply mt-4 overflow-x-auto;
+  }
+
+  .legal-table table {
+    @apply w-full min-w-[32rem] border-collapse text-left text-sm;
+  }
+
+  .legal-table caption {
+    @apply mb-3 text-left text-ink/60;
+  }
+
+  .legal-table th,
+  .legal-table td {
+    @apply border-t border-ink/10 py-3 pr-4 align-top;
+  }
+
+  .legal-table th {
+    @apply border-t-0 text-ink;
+  }
+
   .focus-ring-inverse {
     @apply outline-none focus-visible:ring-2 focus-visible:ring-white focus-visible:ring-offset-4 focus-visible:ring-offset-ink;
   }
