@@ -261,7 +261,7 @@ export const caseStudies: CaseStudy[] = [
       "P2P trading with escrow, appeals and a live chat between both sides of a deal.",
       "The iOS app in React Native and Expo on the existing API, in TestFlight about two months after the start.",
       "An admin panel with a log of critical actions, CI deploys with migrations and error tracking.",
-      "A support bot on the Claude API that answers real users and hands complex cases to a human operator, checked by evals in CI.",
+      "A support bot on the Claude API that hands complex cases to a human operator, checked by evals in CI.",
     ],
   },
   {
