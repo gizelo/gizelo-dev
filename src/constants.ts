@@ -416,6 +416,6 @@ export const ownApps = [
     platform: "iOS",
     status: "Coming soon to the App Store",
     summary:
-      "Steer a hungry whirlpool around a snowy, storm-wrecked bay, swallow everything in sight and grow big enough to tidy it all up.",
+      "Steer a hungry whirlpool around a sunny, storm-wrecked bay, swallow everything in sight and grow big enough to tidy it all up.",
   },
 ] as const;
