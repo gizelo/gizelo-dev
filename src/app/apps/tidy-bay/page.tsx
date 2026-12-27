@@ -41,6 +41,13 @@ export default function Page() {
         Updating the app keeps your progress.
       </p>
 
+      <h3>How do I restore my purchases?</h3>
+      <p>
+        Open the shop in the game and tap <em>Restore purchases</em>. This brings back the removal
+        of ads. Coins, boards and boosters cannot be restored. Refunds are handled by Apple at{" "}
+        <a href="https://reportaproblem.apple.com/">reportaproblem.apple.com</a>.
+      </p>
+
       <h3>How do I change my ad and privacy choices?</h3>
       <p>
         Open the game, tap <em>Settings → Privacy</em>, and change your consent choices there.
@@ -49,7 +56,7 @@ export default function Page() {
       <h3>How do I request deletion of my data?</h3>
       <p>
         Your game progress lives only on your device; delete the app to remove it. For analytics
-        data, copy your analytics ID from the <em>Settings</em> screen and email it to{" "}
+        data, copy your analytics ID under <em>Settings → Privacy</em> and email it to{" "}
         <a href={mail("Tidy Bay data deletion")}>{site.email}</a>. I will delete it within one
         month. Details are in the <Link href={`${path}/privacy#deletion`}>privacy policy</Link>.
       </p>
